@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Batman Cluster</title>
+<meta name="theme-color" content="#030407">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:dark;--gold:#f8c52a;--dim:#645721}
+*{box-sizing:border-box}body{margin:0;background:#030407;color:#f2f3f5;font:15px system-ui,sans-serif;display:grid;min-height:100vh;place-items:center}
+main{width:min(1200px,98vw);padding:28px;background:radial-gradient(ellipse at 50% 55%,#181b20,#07090c 58%,#030407);border:1px solid #292c30;border-radius:20px;box-shadow:0 20px 80px #000}
+header,footer{display:flex;justify-content:space-between;align-items:center;color:#8c929b;font-size:12px;letter-spacing:.2em}
+header strong{color:var(--gold)}svg{width:100%;height:auto;display:block}.arc{fill:none;stroke:#292c31;stroke-width:16;stroke-linecap:round}.progress{fill:none;stroke:var(--gold);stroke-width:16;stroke-linecap:round;filter:drop-shadow(0 0 8px #f8c52688)}.tick{stroke:#62666e;stroke-width:2}.major{stroke:#c3c7cc;stroke-width:3}.label{font-size:13px;fill:#8a9098}.big{font-size:62px;font-weight:700;fill:#fff;font-variant-numeric:tabular-nums}.unit{font-size:13px;letter-spacing:3px;fill:#a3a8b0}.gold{fill:var(--gold)}.tiny{font-size:11px;letter-spacing:2px;fill:#9da2aa}.controls{display:flex;gap:18px;align-items:center;flex-wrap:wrap;padding:15px 0 0;border-top:1px solid #22262b}.controls label{flex:1;min-width:120px;font-size:12px;color:#adb2ba}.controls input{display:block;width:100%;accent-color:var(--gold)}button{background:#181b20;border:1px solid #555;color:#f8c52a;padding:10px 16px;border-radius:7px;cursor:pointer}button:hover{border-color:var(--gold)}footer{margin-top:16px;letter-spacing:.08em}
+@media(max-width:650px){main{padding:12px;border-radius:0}header{font-size:9px;letter-spacing:.08em}footer{font-size:9px}.controls{gap:10px}.controls button{flex:1}}main:fullscreen{width:100%;height:100%;border:0;border-radius:0;display:flex;flex-direction:column;justify-content:center}main:fullscreen svg{max-height:70vh}
+body{overflow:hidden;background:#03060b}main{position:relative;isolation:isolate;width:100vw;height:100dvh;max-width:none;border:0;border-radius:0;padding:0;display:flex;flex-direction:column;justify-content:center;background:none;overflow:hidden}#gotham{position:absolute;inset:0;width:100%;height:100%;z-index:-2}main:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,transparent 25%,#020306aa 100%);pointer-events:none;z-index:-1}header{position:absolute;top:3%;left:4%;right:4%;color:#c5c8ce}main>svg{width:100%;height:100%;max-height:none!important;filter:drop-shadow(0 2px 6px #000)}footer{position:absolute;bottom:3%;left:4%;right:4%;margin:0;pointer-events:none}.controls{position:absolute;bottom:8%;left:4%;right:4%;background:#080c13ec;border:1px solid #47402c;border-radius:12px;padding:14px;display:none;z-index:5}.controls.open{display:flex}#settings{position:absolute;right:4%;top:9%;z-index:6;opacity:.65;font-size:11px;padding:7px 11px;letter-spacing:.12em}#settings:hover,#settings:focus-visible{opacity:1}.arc{stroke:#242d3abb}.progress{stroke-width:11}.big{paint-order:stroke;stroke:#080b11;stroke-width:3px}.tiny,.label,.unit{fill:#b6bcc7;paint-order:stroke;stroke:#080b11;stroke-width:2px}.gold{fill:var(--gold)}#centerBat{opacity:.85;transform-origin:550px 135px;animation:float 5s ease-in-out infinite}@keyframes float{50%{transform:translateY(-7px);opacity:1}}@media(prefers-reduced-motion:reduce){#centerBat{animation:none}}
+</style>
+</head>
+<body><main>
+<canvas id="gotham" aria-hidden="true"></canvas>
+<header><strong>GOTHAM / NIGHTFALL</strong><span>M850i xDRIVE</span><span>SIMULATION</span></header>
+<button id="settings" aria-expanded="false" aria-controls="controls">MENU</button>
+<svg viewBox="0 0 1100 430" role="img" aria-label="Batman-inspired simulated instrument cluster">
+<defs><linearGradient id="bat" x2="0" y2="1"><stop stop-color="#ffe178"/><stop offset="1" stop-color="#d29a11"/></linearGradient></defs>
+<g id="left"><path id="speedTrack" class="arc"/><path id="speedArc" class="progress"/><g id="speedTicks"/><text x="250" y="205" text-anchor="middle" class="big" id="speedValue">0</text><text x="250" y="234" text-anchor="middle" class="unit">MPH</text></g>
+<g id="right"><path id="rpmTrack" class="arc"/><path id="rpmArc" class="progress"/><g id="rpmTicks"/><text x="850" y="205" text-anchor="middle" class="big" id="rpmValue">0.8</text><text x="850" y="234" text-anchor="middle" class="unit">RPM × 1000</text></g>
+<g id="centerBat"><g transform="translate(550 103)"><path fill="url(#bat)" d="M-87 0 Q-64 8 -42 -15 L-22 -4 L-12 -30 L-6 -14 L6 -14 L12 -30 L22 -4 L42 -15 Q64 8 87 0 Q54 15 42 37 Q24 18 0 55 Q-24 18 -42 37 Q-54 15 -87 0Z"/></g></g>
+<text x="550" y="192" text-anchor="middle" class="tiny">THE DARK KNIGHT</text>
+<text x="550" y="260" text-anchor="middle" class="big gold" id="gear">P</text><text x="550" y="283" text-anchor="middle" class="tiny">GEAR</text>
+<path d="M470 316 H630" stroke="#333"/><text x="550" y="343" text-anchor="middle" class="unit" id="mode">COMFORT</text>
+<text x="85" y="396" class="tiny">FUEL</text><rect x="135" y="386" width="145" height="8" rx="4" fill="#292c31"/><rect x="135" y="386" width="108" height="8" rx="4" fill="#f8c52a"/>
+<text x="1015" y="396" text-anchor="end" class="tiny">COOLANT · 195°F</text>
+<text x="550" y="397" text-anchor="middle" class="tiny">NIGHT EDITION</text>
+</svg>
+<div class="controls" id="controls"><label>Speed (simulated)<input id="speed" type="range" min="0" max="200" value="0"></label><label>Engine RPM (simulated)<input id="rpm" type="range" min="0" max="8000" step="100" value="800"></label><button id="demo">Start demo</button><button id="sport">Sport mode</button><button id="motion">Pause scenery</button><button id="fullscreen">Fullscreen</button><button id="install" hidden>Install app</button></div>
+<footer><span>OFFLINE DESIGN PROTOTYPE</span><span>NOT A REAL VEHICLE INSTRUMENT</span></footer>
+</main><script src="cluster.js"></script><script src="nightfall.js"></script></body></html>

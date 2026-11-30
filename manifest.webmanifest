@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Batman Cluster — Gotham",
+  "short_name": "Batman Cluster",
+  "description": "Batman-inspired offline BMW M850i cluster simulator",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#030407",
+  "theme_color": "#030407",
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
