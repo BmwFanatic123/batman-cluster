@@ -26,6 +26,12 @@ control simulated gauges, launch the driving demo, or enter browser fullscreen.
 
 ## Scope
 
+The separate `batman-decor.svg` is a transparent, animated artwork asset,
+with no gauges, vehicle communication, or installer. It is intended for
+desktop preview and evaluation by a theme developer. Its central artwork
+is clipped to a small rectangle; a vehicle-specific safe placement and
+compatibility assessment would still be required.
+
 This is an offline visual prototype. The numbers, gear and vehicle status are simulated. It is not a BMW DKOMBI firmware package, a vehicle diagnostic tool, or a replacement for the original instrument display. Do not use it as a driving instrument.
 
 ## Project layout

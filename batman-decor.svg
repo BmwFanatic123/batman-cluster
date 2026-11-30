@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-label="Animated Batman skyline artwork; no instrument readings">
+  <defs>
+    <radialGradient id="moon"><stop stop-color="#ffe8a2" stop-opacity=".75"/><stop offset="1" stop-color="#f7c64c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#ffe8a2" stop-opacity=".25"/><stop offset="1" stop-color="#ffe8a2" stop-opacity="0"/></linearGradient>
+    <path id="bat" d="M0 0 Q-17 -9 -33 -22 Q-28 0 -18 4 Q-9 0 -5 10 L0 16 L5 10 Q9 0 18 4 Q28 0 33 -22 Q17 -9 0 0Z"/>
+    <clipPath id="artArea"><rect x="470" y="110" width="340" height="250" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#artArea)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-45 0;45 0;-45 0" dur="12s" repeatCount="indefinite"/>
+      <path d="M735 360 L588 154 L670 154Z" fill="url(#beam)"/>
+      <circle cx="630" cy="154" r="68" fill="url(#moon)"/>
+      <circle cx="630" cy="154" r="24" fill="#e8ca77" opacity=".8"/>
+      <use href="#bat" transform="translate(630 154) scale(.48)" fill="#090b10"/>
+    </g>
+    <path d="M470 350V311H486V277H500V301H517V248H532V224H543V248H559V299H573V266H588V280H607V237H624V202H627V178H631V202H638V237H655V310H671V257H693V289H710V242H725V267H742V304H758V275H778V310H810V360H470Z" fill="#111b2a" opacity=".9"/>
+    <g fill="#d4ae61" opacity=".45"><path d="M523 260h4v7h-4zM540 278h4v7h-4zM580 287h4v7h-4zM614 255h4v7h-4zM639 265h4v7h-4zM678 275h4v7h-4zM715 255h4v7h-4zM765 291h4v7h-4z"/><animate attributeName="opacity" values=".2;.65;.2" dur="5s" repeatCount="indefinite"/></g>
+    <g fill="#05080e" stroke="#65768c" stroke-width=".65">
+      <g><animateTransform attributeName="transform" type="translate" values="430 205;850 180" dur="8s" repeatCount="indefinite"/><use href="#bat" transform="scale(.5)"><animateTransform attributeName="transform" type="scale" values=".5 .5;.5 .15;.5 .5" dur=".45s" repeatCount="indefinite"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="435 240;845 220" dur="11s" begin="-4s" repeatCount="indefinite"/><use href="#bat" transform="scale(.35)"><animateTransform attributeName="transform" type="scale" values=".35 .35;.35 .1;.35 .35" dur=".35s" repeatCount="indefinite"/></use></g>
+      <g><animateTransform attributeName="transform" type="translate" values="845 170;435 230" dur="10s" begin="-2s" repeatCount="indefinite"/><use href="#bat" transform="scale(.42)"><animateTransform attributeName="transform" type="scale" values=".42 .42;.42 .12;.42 .42" dur=".4s" repeatCount="indefinite"/></use></g>
+    </g>
+  </g>
+</svg>
